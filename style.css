@@ -10,7 +10,7 @@
     min-height:100vh;
     background:linear-gradient(135deg,#153677,#4e085f);
     padding:10px;
-    border:5px solid black;
+    
 }
 
 .todo-app{
@@ -19,15 +19,14 @@
     background:#fff;
     margin:100px auto 20px;
     padding:40px 30px 70px;
-    border-radius:20px;
+    border-radius:10px;
     
 }
 
 .todo-app h2{
     color:#002765;
     display:flex;
-    padding:5px 10px 10px 5px;
-    font-size:20px;
+    align-items:center;
     margin-bottom:20px;
 }
 
@@ -44,7 +43,7 @@
     border-radius:30px;
     padding-left:20px;
     margin-bottom:25px; 
-    height:37px;   
+  
 }
 
 .row input{
@@ -52,22 +51,46 @@
     border:none;
     outline:none;
     background:transparent;
-    font-size:20px;
+    padding:10px;
 }
 .row button{
     border:None;
     outline:None;
-    background-color: red;
-    width:50px;
-    border-radius:30px;
-    height:37px; 
+    padding:16px 40px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:#dad6d6;
+    background:3ff5945;
+    width:10px;
+    border-radius:40px;
+    height:30px; 
     cursor:pointer;
+    font-size:16x;
+    background-color:red;
 }
 
 ul li{   
-    font-size:20px;
-    padding:5px 10px 8px ;
+
+    padding:12px 8px 12px 50px;
     list-style:none;
     user-select:none;
+    cursor:pointer;
+    position:relative;
+    font-size:17;
+
+}
+ul li::before{
+    content: '';
+    position:absolute;
+    left:10px;
+    top:50%;
+    width:28px;
+    height:28px;
+    border-radius:50%;
+    transform:translateY(-50%);
+    background-image:url(Images2/unchecked.png);
+    background-size:cover;
+    background-position:center;
 }
 
